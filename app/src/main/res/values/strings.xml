@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AR Test</string>
+    <string name="camera_permission_title">Camera access is required</string>
+    <string name="camera_permission_message">Allow camera access to test virtual eyeglass try-on with the front camera.</string>
+    <string name="grant_camera_access">Grant camera access</string>
+    <string name="try_on_title">Virtual Frame Try-On</string>
+    <string name="try_on_subtitle">Prototype spike for optical frame fitting on Android.</string>
+    <string name="tracking_ready">Face tracking active</string>
+    <string name="tracking_waiting">Point your face at the camera</string>
+    <string name="tracking_tip">Keep your face centered and about an arm’s length from the phone.</string>
+    <string name="frames_label">Frames</string>
+    <string name="selection_label">Selected frame</string>
+</resources>
